@@ -1,0 +1,22 @@
+{
+  "name": "pet-island-time-store-manager",
+  "version": "1.0.0",
+  "description": "宠屿时光县城宠物店门店管理系统第一版",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "宠物店",
+    "门店管理",
+    "会员充值",
+    "预约管理"
+  ],
+  "author": "宠屿时光",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
